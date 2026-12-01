@@ -120,7 +120,7 @@ class TreeCareTest extends TestCase
     
 
 
-    public function test_bloque_cuidado_arbol_ajeno(): void
+    public function test_bloqueo_cuidado_arbol_ajeno(): void
     {
         $owner = User::factory()->create();
         $intruder = User::factory()->create();
