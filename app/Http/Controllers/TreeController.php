@@ -25,6 +25,9 @@ class TreeController extends Controller
     {
         $tree = $request->user()->trees()->create($request->validated());
 
+        //Relee el arbol para traer los valores por defecto
+        $tree->refresh();
+
         return (new TreeResource($tree))
         ->response()
         ->setStatusCode(201);
