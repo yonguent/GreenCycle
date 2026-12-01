@@ -252,9 +252,28 @@ class TreeCareTest extends TestCase
         }
     }
 
+    
+    
+    public function test_al_plantar_un_arbol_se_devuelven_los_valores_por_defecto(): void
+    {
+        $user = User::factory()->create();
+        Sanctum::actingAs($user);
+
+        $this->postJson('/api/trees', ['name' => 'Roble'])
+            ->assertCreated()
+            ->assertJsonPath('data.level', 1)
+            ->assertJsonPath('data.health', 100)
+            ->assertJsonPath('data.progress', 0)
+            ->assertJsonPath('data.status', 'ACTIVE')
+            ->assertJsonPath('data.next_care_at', null);
+    }
 
 
 
+    public function test_peticion_sin_token_devuelve_401_aunque_no_pida_json(): void
+    {
+        $this->get('/api/trees')->assertUnauthorized();
+    }
 
 }
 
