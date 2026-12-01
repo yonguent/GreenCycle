@@ -274,3 +274,10 @@ por la cadena de conexión de la base de datos de desarrollo en Neon.
 El repositorio utiliza GitHub Actions para validar pruebas, formato y recursos frontend.
 =======
 <!-- branch protection test -->
+
+
+## Evidencia de pruebas (Sprint 2)
+Comando: `php artisan test`
+Resultado: Tests: 13 passed (52 assertions)
+Fecha: 30/11/2026
+
