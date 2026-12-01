@@ -278,6 +278,6 @@ El repositorio utiliza GitHub Actions para validar pruebas, formato y recursos f
 
 ## Evidencia de pruebas (Sprint 2)
 Comando: `php artisan test`
-Resultado: Tests: 13 passed (52 assertions)
+Resultado: Tests: 15 passed (59 assertions)
 Fecha: 30/11/2026
 
